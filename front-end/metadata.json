@@ -1,0 +1,8 @@
+
+{
+  "name": "StockMaster Pro",
+  "description": "A comprehensive warehouse and inventory management system featuring advanced analytics, real-time stock tracking, user role management, and an AI-powered stock assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
